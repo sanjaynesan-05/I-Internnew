@@ -1,0 +1,72 @@
+/* 1. All @import statements MUST come first. */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+
+/* 2. Tailwind directives MUST come after imports and before your custom styles. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3. All your custom styles, layers, and overrides come LAST. */
+
+/* --- CUSTOM STYLES & ANIMATIONS --- */
+@layer utilities {
+  .animate-in {
+    animation-fill-mode: both;
+  }
+  
+  .slide-in-from-bottom {
+    animation: slide-in-from-bottom 0.3s ease-out;
+  }
+  
+  @keyframes slide-in-from-bottom {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Custom scrollbar for chat */
+.overflow-y-auto::-webkit-scrollbar {
+  width: 4px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb {
+  background: #008080;
+  border-radius: 4px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb:hover {
+  background: #006666;
+}
+
+/* --- BUTTON THEME OVERRIDE: Gradient Teal --- */
+.btn, button, .btn:focus, .btn:active {
+  background: #1F7368 !important;
+  color: #fff !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.btn:hover, button:hover {
+  filter: brightness(1.08);
+  opacity: 1;
+  background: #1F7368 !important;
+}
+
+.btn-outline-primary, .btn-outline-secondary, .btn-outline-success, .btn-outline-danger, .btn-outline-warning, .btn-outline-info, .btn-outline-dark, .btn-outline-light {
+  background: linear-gradient(90deg, #1F7368 0%, #63D7C7 100%) !important;
+  color: #fff !important;
+  border: none !important;
+}
+/* --- END BUTTON THEME OVERRIDE --- */

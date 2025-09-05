@@ -1,0 +1,74 @@
+
+/* 🌟 Login Page Theme Background */
+.view-applicants-theme-bg {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #e0f7fa 0%, #f7f8fa 60%, #e0f2fe 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+/* 🌟 Glassmorphism Card */
+.view-applicants-glass-card {
+  background: rgba(255,255,255,0.85);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(20,184,166,0.10), 0 1.5px 8px rgba(56,189,248,0.08);
+  padding: 40px 32px;
+  max-width: 1100px;
+  width: 100%;
+  margin: auto;
+}
+
+/* 🌟 Title */
+.theme-title {
+  background: linear-gradient(90deg, #14b8a6 0%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+/* 🌟 Glowing Button */
+.theme-glow-btn {
+  background: linear-gradient(90deg, #14b8a6 0%, #38bdf8 100%);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 18px;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(20,184,166,0.08), 0 0px 0px 0px #38bdf8;
+  transition: box-shadow 0.2s, background 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+.theme-glow-btn:hover {
+  box-shadow: 0 4px 16px rgba(56,189,248,0.18), 0 0px 12px 2px #38bdf8;
+  background: linear-gradient(90deg, #38bdf8 0%, #14b8a6 100%);
+}
+
+/* 🌟 Table Styling */
+.theme-table {
+  text-align: center;
+  border-radius: 8px;
+  background: transparent;
+}
+.theme-table-header {
+  background: linear-gradient(90deg, #14b8a6 0%, #38bdf8 100%);
+  color: #fff;
+  text-align: center;
+}
+
+.applicants-table a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+.applicants-table a:hover {
+  text-decoration: underline;
+}
+

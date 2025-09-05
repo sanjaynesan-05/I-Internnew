@@ -1,0 +1,170 @@
+.internship-detail-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #F2EFE7 0%, #006A71 100%);
+    padding: 4rem 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.internship-detail-wrapper {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.internship-detail-card {
+    background: #fff;
+    border-radius: 1.25rem;
+    box-shadow: 0px 8px 30px rgba(0, 106, 113, 0.15);
+    padding: 3rem 2rem;
+    border: 1px solid rgba(72, 166, 167, 0.2);
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+.internship-title-detail {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #006A71;
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+}
+
+.company-name {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #48A6A7;
+    margin-bottom: 0.5rem;
+}
+
+.posted-date {
+    font-size: 0.95rem;
+    color: #888;
+    margin-bottom: 1.5rem;
+}
+
+.match-score-wrapper {
+    background: linear-gradient(135deg, #48A6A7, #006A71);
+    color: white;
+    padding: 1rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(72, 166, 167, 0.15);
+    min-width: 120px;
+    margin-bottom: 2rem;
+}
+
+.match-score-value {
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.match-score-label {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.badges-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 1.5rem 0;
+}
+
+.badges-container .badge {
+    font-size: 0.95rem;
+    padding: 0.6em 1em;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    border-radius: 25px;
+    background: #F2EFE7;
+    color: #006A71;
+    border: 1px solid #9ACBD0;
+}
+
+.section {
+    margin-top: 2rem;
+    background: #FFFAF3;
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0px 2px 12px rgba(72, 166, 167, 0.07);
+}
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #006A71;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #48A6A7;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.section-content {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #333;
+}
+
+.details-list {
+    list-style: none;
+    padding-left: 0;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+.details-list li {
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: flex-start;
+}
+
+.apply-button {
+    background: linear-gradient(135deg, #48A6A7, #006A71);
+    color: white;
+    border: none;
+    padding: 0.75rem 2.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: background 0.3s, box-shadow 0.3s;
+    box-shadow: 0 2px 8px rgba(72, 166, 167, 0.12);
+    margin-top: 2rem;
+}
+
+.apply-button:hover {
+    background: #108575;
+    box-shadow: 0 4px 12px rgba(72, 166, 167, 0.18);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 767px) {
+    .internship-detail-page {
+        padding: 1.5rem 0.5rem;
+    }
+    .internship-title-detail {
+        font-size: 2rem;
+    }
+    .match-score-wrapper {
+        margin-top: 1rem;
+        width: 100%;
+    }
+    .internship-detail-card {
+        padding: 1.5rem 0.5rem;
+    }
+    .section {
+        padding: 1rem;
+    }
+}

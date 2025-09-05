@@ -1,0 +1,128 @@
+.trending-carousel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 2rem 0;
+  background: linear-gradient(90deg, #63D7C7 0%, #048C91 100%);
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(99,215,199,0.10);
+  padding: 2rem 0;
+}
+
+.carousel-content,
+.carousel-content.carousel-multi {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: stretch;
+  width: 100%;
+  max-width: 900px;
+  min-height: 320px;
+  background: transparent;
+}
+
+.carousel-content.carousel-multi .internship-card {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 280px;
+  animation: flowIn 1s cubic-bezier(.39,.575,.565,1) both;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(99,215,199,0.08);
+  margin: 0 8px;
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.carousel-btn {
+  background: linear-gradient(90deg, #1F7368 0%, #63D7C7 100%);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: filter 0.2s;
+}
+
+.carousel-btn:hover {
+  filter: brightness(1.1);
+}
+
+.carousel-indicator {
+  font-size: 1rem;
+  color: #1F7368;
+  font-weight: 600;
+}
+
+/* --- FLOW ANIMATION FOR CAROUSEL CARDS --- */
+@keyframes flowIn {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95) rotate(-2deg);
+  }
+  60% {
+    opacity: 0.7;
+    transform: translateY(-8px) scale(1.03) rotate(1deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+}
+
+/* Slight stagger for each card */
+.carousel-content.carousel-multi .internship-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.carousel-content.carousel-multi .internship-card:nth-child(2) {
+  animation-delay: 0.3s;
+}
+.carousel-content.carousel-multi .internship-card:nth-child(3) {
+  animation-delay: 0.5s;
+}
+
+/* Marquee animation for carousel */
+.animate-marquee {
+  animation: marquee 18s linear infinite;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Responsive adjustments for carousel cards */
+.trending-carousel .internship-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #006A71;
+}
+.trending-carousel .internship-details {
+  font-size: 0.95rem;
+  color: #444;
+}
+.trending-carousel .internship-apply-btn {
+  background: #63D7C7;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.trending-carousel .internship-apply-btn:hover {
+  background: #048C91;
+}

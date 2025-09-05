@@ -1,0 +1,62 @@
+.blog-theme-container {
+  background: linear-gradient(90deg, #63D7C7 0%, #048C91 100%);
+  min-height: 100vh;
+  padding: 3rem 1rem;
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(99,215,199,0.10);
+  animation: fadeInBlog 1.2s cubic-bezier(.39,.575,.565,1);
+}
+
+@keyframes fadeInBlog {
+  0% { opacity: 0; transform: scale(0.97) translateY(30px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.blog-card {
+  border: 2px solid #5ddcff;
+  min-height: 370px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #121212;
+  transition: box-shadow 0.3s, transform 0.3s, border-color 0.3s;
+  box-shadow: 0 2px 16px rgba(93,220,255,0.08);
+  position: relative;
+  overflow: hidden;
+}
+.blog-card:hover {
+  box-shadow: 0 8px 32px rgba(93,220,255,0.18), 0 0 0 4px #5ddcff33;
+  border-color: #fff;
+  transform: translateY(-8px) scale(1.04);
+}
+.blog-card-img {
+  border-bottom: 2px solid #5ddcff;
+  transition: filter 0.3s, transform 0.3s;
+}
+.blog-card:hover .blog-card-img {
+  filter: brightness(1.15) saturate(1.2);
+  transform: scale(1.05);
+}
+.blog-card-title {
+  transition: color 0.3s, transform 0.3s;
+}
+.blog-card:hover .blog-card-title {
+  color: #5ddcff;
+  transform: scale(1.07) skewX(-2deg);
+}
+.blog-card::before {
+  content: "";
+  position: absolute;
+  top: -40px; left: -40px;
+  width: 80px; height: 80px;
+  background: radial-gradient(circle, #5ddcff55 60%, transparent 100%);
+  z-index: 0;
+  transition: opacity 0.3s;
+  opacity: 0.7;
+}
+.blog-card:hover::before {
+  opacity: 1;
+}
+.blog-card .p-5 {
+  z-index: 1;
+}

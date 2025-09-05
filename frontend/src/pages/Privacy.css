@@ -1,0 +1,99 @@
+/* 🌟 Privacy.css - Professional Styling Consistent with I-Intern */
+
+/* --- PATCH: Format Privacy page like Home and About pages --- */
+.privacy-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #F2EFE7 0%, #006A71 100%);
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.privacy-wrapper {
+  width: 100vw;
+  max-width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.privacy-card {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0px 8px 30px rgba(0, 106, 113, 0.15);
+  padding: 3rem 2rem;
+  width: 100%;
+  max-width: 800px;
+  border: 1px solid rgba(72, 166, 167, 0.2);
+  margin: 0 auto;
+}
+
+.privacy-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.privacy-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #006A71;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px rgba(0,106,113,0.08);
+}
+
+.privacy-subtitle {
+  font-size: 1.125rem;
+  color: #48A6A7;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.privacy-content p,
+.privacy-list {
+  font-size: 1rem;
+  color: #006A71;
+  line-height: 1.6;
+}
+
+.privacy-list {
+  margin-left: 20px;
+}
+
+.privacy-button {
+  background: linear-gradient(135deg, #48A6A7, #006A71);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  font-size: 1.125rem;
+  transition: background 0.3s, box-shadow 0.3s;
+  box-shadow: 0px 4px 15px rgba(72, 166, 167, 0.15);
+}
+
+.privacy-button:hover {
+  background: #108575;
+  box-shadow: 0px 8px 25px rgba(72, 166, 167, 0.3);
+}
+
+@media (max-width: 480px) {
+  .privacy-card {
+    padding: 1.25rem;
+  }
+  .privacy-title {
+    font-size: 1.5rem;
+  }
+  .privacy-button {
+    font-size: 1rem;
+    padding: 0.75rem 1rem;
+  }
+}
+/* --- END PATCH --- */

@@ -1,0 +1,56 @@
+/* 🌟 Employer Theme Background */
+.hired-interns-theme-bg {
+    min-height: 100vh;
+    background: linear-gradient(120deg, #e0f7fa 0%, #f7f8fa 60%, #e0f2fe 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+}
+
+/* Dashboard Title */
+.dashboard-title {
+    font-weight: bold;
+    color: #004d4d;
+}
+
+/* 🌟 Glassmorphism Card */
+.hired-interns-glass-card {
+    background: rgba(255,255,255,0.85);
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(20,184,166,0.10), 0 1.5px 8px rgba(56,189,248,0.08);
+    padding: 40px 32px;
+    max-width: 900px;
+    width: 100%;
+    margin: auto;
+}
+.hired-interns-glass-card-inner {
+    background: rgba(255,255,255,0.95);
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(20,184,166,0.08);
+    padding: 24px;
+}
+
+/* 🌟 Table Styling */
+.theme-table {
+    text-align: center;
+    border-radius: 8px;
+    background: transparent;
+}
+.theme-table-header {
+    background: linear-gradient(90deg, #14b8a6 0%, #38bdf8 100%);
+    color: #fff;
+    text-align: center;
+}
+.theme-table-header th svg {
+    margin-right: 5px;
+}
+.theme-title {
+    background: linear-gradient(90deg, #14b8a6 0%, #38bdf8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+}

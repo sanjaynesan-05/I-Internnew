@@ -1,0 +1,235 @@
+.tracker-card {
+    align-items: flex-start;
+    text-align: left;
+    padding: 1.5rem 1.2rem;
+    box-shadow: 0 2px 8px rgba(99,215,199,0.08);
+    min-width: 260px;
+    max-width: 340px;
+}
+.tracker-card .card-header {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #006A71;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 0.5rem;
+}
+.tracker-body {
+    width: 100%;
+}
+.apps-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+.app-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #eee;
+}
+.app-title-status {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.app-title {
+    font-size: 1.08rem;
+    font-weight: 600;
+    color: #006A71;
+}
+.app-details {
+    font-size: 0.95rem;
+    color: #555;
+    margin-top: 2px;
+}
+.app-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.25rem;
+}
+/* --- Dashboard Grid Layout --- */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 2fr 1.2fr; /* left - middle - right */
+    gap: 1.5rem;
+    padding: 1.5rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Left, Middle, Right Columns */
+.left-column, 
+.middle-column, 
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Profile + Tracker cards (left column) */
+.left-column .card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    background: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    align-items: flex-start;
+    text-align: left;
+}
+.left-column .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+/* Middle column (internship search + recommendations) */
+.middle-column .card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background: #fff;
+    padding: 1rem;
+}
+
+/* Right column */
+.right-column .card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background: #fff;
+    padding: 1rem;
+}
+
+/* Resume builder button (bottom right) */
+.resume-builder {
+    margin-top: auto;
+    text-align: center;
+}
+.resume-builder .btn {
+    border-radius: 10px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    padding: 0.8rem 1.2rem;
+    background-color: #006A71;
+    color: #fff;
+    transition: background 0.2s ease;
+    width: 100%;
+}
+.resume-builder .btn:hover {
+    background-color: #048C91;
+}
+
+/* --- Responsive Layout --- */
+@media (max-width: 1024px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .right-column {
+        grid-column: span 2;
+        flex-direction: row;
+        gap: 1rem;
+    }
+    .resume-builder {
+        flex: 1;
+    }
+}
+@media (max-width: 768px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+    .right-column {
+        flex-direction: column;
+    }
+}
+
+/* ---------------- PROFILE CARD ---------------- */
+.profile-card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    text-align: center;
+}
+
+/* Profile header (PROFILE title + View Profile btn) */
+.profile-card .card-header {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+.profile-card .card-header h2 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0;
+}
+.profile-card .btn-text {
+    background: #ffffff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+.profile-card .btn-text:hover {
+    background: #ffffff;
+}
+
+/* Avatar circle */
+.avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background-color: #e0e0e0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Profile info text */
+.profile-info h3 {
+    margin: 0.5rem 0 0 0;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+.profile-info p {
+    margin: 2px 0;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* Action buttons */
+.profile-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 0.8rem;
+    flex-wrap: wrap;
+}
+.profile-actions .btn {
+    background: #006A71;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+.profile-actions .btn:hover {
+    background: #048C91;
+}

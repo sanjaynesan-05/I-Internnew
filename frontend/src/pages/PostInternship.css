@@ -1,0 +1,125 @@
+/* 🌟 Employer Theme Background */
+.post-internship-theme-bg {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #e0f7fa 0%, #f7f8fa 60%, #e0f2fe 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+/* 🌟 Glassmorphism Card */
+.post-internship-glass-card {
+  background: rgba(255,255,255,0.85);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(20,184,166,0.10), 0 1.5px 8px rgba(56,189,248,0.08);
+  padding: 40px 32px;
+  max-width: 600px;
+  width: 100%;
+  margin: auto;
+}
+
+/* 🌟 Title */
+.theme-title {
+  background: linear-gradient(90deg, #14b8a6 0%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+/* 🌟 Glowing Button */
+.theme-glow-btn {
+  background: linear-gradient(90deg, #14b8a6 0%, #38bdf8 100%);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 0;
+  font-weight: 600;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 8px rgba(20,184,166,0.08), 0 0px 0px 0px #38bdf8;
+  transition: box-shadow 0.2s, background 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+.theme-glow-btn:hover {
+  box-shadow: 0 4px 16px rgba(56,189,248,0.18), 0 0px 12px 2px #38bdf8;
+  background: linear-gradient(90deg, #38bdf8 0%, #14b8a6 100%);
+}
+
+/* 🌟 Profile section */
+.dashboard-profile {
+  margin-bottom: 20px;
+}
+
+.dashboard-profile img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid #006A71;
+}
+
+.dashboard-profile h2 {
+  font-size: 22px;
+  color: #006A71;
+  margin-top: 10px;
+}
+
+/* 🌟 Applications & Recommendations */
+.dashboard-section {
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  background: rgba(240, 240, 240, 0.8);
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-section h3 {
+  font-size: 18px;
+  color: #014f56;
+  margin-bottom: 10px;
+}
+
+/* 🌟 List styling */
+.dashboard-list .list-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-radius: 8px;
+  transition: 0.3s ease-in-out;
+}
+
+.dashboard-list .list-group-item:hover {
+  background-color: #f8f9fa;
+}
+
+/* 🌟 Buttons */
+.dashboard-btn {
+  width: 100%;
+  background: rgba(14, 145, 134, 0.9);
+  color: white;
+  font-size: 16px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+.dashboard-btn:hover {
+  background: rgba(10, 120, 112, 1);
+  transform: scale(1.02);
+}
+
+/* 🌟 Responsive Adjustments */
+@media (max-width: 768px) {
+  .intern-dashboard-container {
+    padding: 20px;
+  }
+
+  .dashboard-btn {
+    font-size: 14px;
+  }
+}

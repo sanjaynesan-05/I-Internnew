@@ -1,0 +1,189 @@
+/* ---------------- CONTAINER ---------------- */
+.discover-interns-container {
+    padding: 3rem 1rem;
+    background: linear-gradient(to bottom right, #f9fafc, #eef7f6);
+    min-height: 100vh;
+}
+
+/* ---------------- TITLES ---------------- */
+.discover-interns-title {
+    text-align: center;
+    font-weight: 700;
+    color: #004d4d;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.discover-interns-subtitle {
+    text-align: center;
+    color: #555;
+    margin-bottom: 2.5rem;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* ---------------- SEARCH BAR ---------------- */
+.search-form {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.search-bar-wrapper {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 40px;
+    padding: 0.6rem 1rem 0.6rem 1.4rem;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e5e7eb;
+    transition: box-shadow 0.2s ease;
+}
+
+.search-bar-wrapper:focus-within {
+    box-shadow: 0 8px 20px rgba(0, 106, 113, 0.15);
+}
+
+.search-bar-icon {
+    color: #999;
+    margin-right: 0.75rem;
+    font-size: 1.2rem;
+}
+
+.search-input {
+    border: none;
+    box-shadow: none !important;
+    flex-grow: 1;
+    font-size: 0.95rem;
+    color: #333;
+}
+
+.search-input::placeholder {
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+.search-input:focus {
+    outline: none;
+}
+
+/* ---------------- INTERN CARD ---------------- */
+.intern-card {
+    border: none;
+    border-radius: 16px;
+    background: #fff;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    overflow: hidden;
+    padding: 1rem;
+    position: relative;
+}
+
+.intern-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.intern-name {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #1e3a8a;
+    margin-bottom: 0.3rem;
+}
+
+.match-badge {
+    font-size: 0.85rem;
+    background-color: #006a71 !important;
+    color: #fff !important;
+    padding: 0.35rem 0.7rem;
+    border-radius: 12px;
+}
+
+/* ---------------- BIO ---------------- */
+.intern-bio {
+    font-size: 0.9rem;
+    color: #4b5563;
+    margin-top: 0.5rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 54px;
+    line-height: 1.4;
+}
+
+/* ---------------- SKILLS ---------------- */
+.skills-section {
+    margin-top: 1.2rem;
+    border-top: 1px solid #f1f3f5;
+    padding-top: 1rem;
+}
+
+.skills-section h6 {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #6c757d;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.6rem;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skill-pill {
+    font-size: 0.8rem;
+    background: #e6fcf9 !important;
+    color: #006a71 !important;
+    border: none;
+    padding: 0.4rem 0.9rem;
+    font-weight: 500;
+    border-radius: 20px;
+    transition: background 0.2s ease;
+}
+
+.skill-pill:hover {
+    background: #d0f7f2 !important;
+}
+
+/* ---------------- CARD ACTIONS ---------------- */
+.card-actions {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 0.8rem;
+}
+
+.card-actions .btn {
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    flex: 1;
+}
+
+.card-actions .btn-outline-primary {
+    border: 1px solid #006a71;
+    color: #006a71;
+}
+
+.card-actions .btn-outline-primary:hover {
+    background: #006a71;
+    color: #fff;
+}
+
+.card-actions .btn-primary {
+    background: #006a71;
+    border: none;
+}
+
+.card-actions .btn-primary:hover {
+    background: #048c91;
+}

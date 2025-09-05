@@ -1,0 +1,204 @@
+body {
+  background-color: #f9f9f7;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h2, h5 {
+  color: #006d77;
+  font-weight: bold;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  background-color: #fff;
+  padding: 20px;
+  animation: fadeInUp 0.6s ease;
+}
+
+.card h5 {
+  color: #023e3e;
+  margin-bottom: 20px;
+}
+
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #008080;
+  box-shadow: 0 0 0 2px rgba(0, 128, 128, 0.2);
+}
+
+button {
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+button.btn-outline-primary {
+  color: #006d77;
+  border-color: #006d77;
+}
+
+button.btn-outline-primary:hover {
+  background-color: #006d77;
+  color: #fff;
+}
+
+button.btn-success {
+  background-color: #006d77;
+  border-color: #006d77;
+}
+
+button.btn-success:hover {
+  background-color: #004d4d;
+  border-color: #004d4d;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* ---------- Progress Bar ---------- */
+.progress-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 30px 0;
+  position: relative;
+  padding: 0 20px;
+}
+
+.progress-container::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  right: 20px;
+  height: 4px;
+  background-color: #e0e0e0;
+  transform: translateY(-50%);
+  z-index: 1;
+  border-radius: 4px;
+}
+
+.progress {
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  height: 4px;
+  background-color: #006d77;
+  transform: translateY(-50%);
+  z-index: 2;
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+
+.step {
+  position: relative;
+  z-index: 3;
+  width: 32px;
+  height: 32px;
+  background-color: #e0e0e0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: bold;
+  color: #666;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.step.active {
+  background-color: #006d77;
+  color: #fff;
+  transform: scale(1.15);
+}
+
+.step.completed {
+  background-color: #83c5be;
+  color: #fff;
+}
+
+/* ---------- Wizard Navigation ---------- */
+.wizard-navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.wizard-navigation button {
+  min-width: 130px;
+  border-radius: 8px;
+}
+
+/* ---------- Animations ---------- */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.flash-card {
+  animation: slideIn 0.6s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* ---------- Celebration State ---------- */
+.final-step .card {
+  border: 2px solid #83c5be;
+  box-shadow: 0 6px 16px rgba(0, 109, 119, 0.2);
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(0, 109, 119, 0.4); }
+  70% { box-shadow: 0 0 0 12px rgba(0, 109, 119, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(0, 109, 119, 0); }
+}
+
+/* ---------- Printable Resume Area ---------- */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  #root > * {
+    display: none !important;
+  }
+
+  .react-to-print-content,
+  .react-to-print-content * {
+    visibility: visible;
+  }
+
+  .react-to-print-content {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 20px;
+  }
+}

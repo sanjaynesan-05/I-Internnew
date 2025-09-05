@@ -1,0 +1,132 @@
+/* Verify Email Page Styles - I-Intern Color Schema */
+
+.verify-email-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #F2EFE7 0%, rgba(72, 166, 167, 0.1) 100%);
+  padding: 2rem 1rem;
+  font-family: system-ui, -apple-system, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.verify-email-wrapper {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.verify-email-card {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0px 8px 30px rgba(0, 106, 113, 0.15);
+  padding: 3rem;
+  border: 1px solid rgba(72, 166, 167, 0.2);
+  width: 100%;
+}
+
+.verify-email-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.verify-email-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #006A71;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+.verify-email-subtitle {
+  font-size: 1.125rem;
+  color: #48A6A7;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.verify-email-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  width: 100%;
+}
+
+.verify-email-form .form-label {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #006A71;
+}
+
+.verify-email-form .form-control {
+  border-radius: 25px;
+  border: 1px solid #9ACBD0;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+.verify-btn {
+  background: linear-gradient(135deg, #48A6A7, #006A71);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  font-size: 1.125rem;
+  transition: background 0.3s, box-shadow 0.3s;
+  box-shadow: 0px 4px 15px rgba(72, 166, 167, 0.15);
+}
+
+.verify-btn:disabled {
+  background: #a5b4fc;
+  cursor: not-allowed;
+}
+
+.verify-btn:hover {
+  background: #108575;
+  box-shadow: 0px 8px 25px rgba(72, 166, 167, 0.3);
+}
+
+.verify-link {
+  display: block;
+  text-align: center;
+  margin-top: 1.5rem;
+  color: #48A6A7;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.verify-message {
+  text-align: center;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.verify-success {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.verify-error {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+@media (max-width: 480px) {
+  .verify-email-card {
+    padding: 1.25rem;
+  }
+  .verify-email-title {
+    font-size: 1.5rem;
+  }
+  .verify-btn {
+    font-size: 1rem;
+    padding: 0.75rem 1rem;
+  }
+}

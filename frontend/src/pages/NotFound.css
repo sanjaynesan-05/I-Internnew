@@ -1,0 +1,64 @@
+
+.not-found-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+.not-found-content {
+  max-width: 600px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 2.5rem 2rem;
+  animation: fadeInUp 1.2s cubic-bezier(.39,.575,.565,1) both;
+}
+
+.svg-illustration {
+  margin-bottom: 1.5rem;
+}
+
+.error-code-svg {
+  font-family: 'Quicksand', 'Manrope', Arial, sans-serif;
+  animation: bounce 1.2s infinite alternate;
+}
+
+.error-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.error-message {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #666;
+}
+
+.animated-bounce {
+  animation: bounceBtn 1.2s infinite alternate;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounce {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-12px); }
+}
+
+@keyframes bounceBtn {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-6px); }
+}
